@@ -1,6 +1,6 @@
 Welcome to the RemoteNotifierClient wiki!
 
-### To Do ### 
+### To Do
 
 * Remove Hello World
 * Change name in Launcher
